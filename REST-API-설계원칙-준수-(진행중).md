@@ -6,4 +6,4 @@
 POST /ask/create → RESTful API에서는 리소스(명사)를 사용하며, 동사는 피하는 것이 좋다.  
 올바른 예: POST /asks
 
-![image](https://github.com/user-attachments/assets/56061700-5668-4e9c-9912-e801741e5da6)
+![image](https://github.com/user-attachments/assets/a1158a3a-ec17-4a70-b4d5-1ff9d103b744)
